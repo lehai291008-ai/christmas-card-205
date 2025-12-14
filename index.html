@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giáng Sinh An Lành — Lời chúc & QR</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- html5-qrcode (quét) -->
+  <script src="https://unpkg.com/html5-qrcode@2.3.7/minified/html5-qrcode.min.js"></script>
+  <!-- qrcode library (tạo QR) -->
+  <script src="https://cdn.jsdelivr.net/npm/qrcode@1.5.1/build/qrcode.min.js"></script>
+</head>
+<body>
+  <div class="page">
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <h1>Giáng Sinh An Lành</h1>
+        <p class="tagline">Một lời chúc ấm áp, một mã QR để chia sẻ yêu thương</p>
+      </div>
+      <div class="controls-header">
+        <button id="toggle-music" class="btn small muted" title="Phát/ Tắt nhạc (tùy chọn)">Phát nhạc</button>
+        <a class="btn small" href="#" id="download-template" title="Tải trang làm file tĩnh (HTML)">Tải trang</a>
+      </div>
+    </header>
+
+    <main class="wrap" role="main">
+      <!-- Greeting card -->
+      <section class="card greeting" aria-labelledby="greetingTitle">
+        <h2 id="greetingTitle" class="card-title">Lời chúc ấm áp</h2>
+
+        <div class="greeting-body">
+          <div class="tree-area" aria-hidden="false">
+            <!-- Detailed SVG cây thông -->
+            <svg class="tree" viewBox="0 0 420 520" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cây thông Giáng Sinh được trang trí">
+              <!-- background glow -->
+              <defs>
+                <radialGradient id="glow" cx="50%" cy="20%" r="60%">
+                  <stop offset="0%" stop-color="#fff8c2" stop-opacity="0.55"/>
+                  <stop offset="45%" stop-color="#ffd98c" stop-opacity="0.14"/>
+                  <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+                  <feGaussianBlur stdDeviation="4"/>
+                </filter>
+              </defs>
+
+              <!-- star -->
+              <g transform="translate(210,38)" class="star">
+                <polygon points="0,-24 7,-7 24,-7 10,3 15,23 0,13 -15,23 -10,3 -24,-7 -7,-7" fill="#ffec64" stroke="#ffd24d" stroke-width="0.8"/>
+                <circle r="18" fill="url(#glow)" opacity="0.18" filter="url(#soft)"/>
+              </g>
+
+              <!-- tree layers -->
+              <g transform="translate(210,120)">
+                <path class="layer layer1" d="M -160 60 Q 0 -140 160 60 Q 110 30 40 -10 Q 0 -60 -40 -10 Q -110 30 -160 60 Z" fill="#0b5c2e"/>
+                <path class="layer layer2" d="M -140 130 Q 0 -40 140 130 Q 95 100 40 70 Q 0 30 -40 70 Q -95 100 -140 130 Z" transform="translate(0,60)" fill="#116b33"/>
+                <path class="layer layer3" d="M -120 200 Q 0 30 120 200 Q 80 170 30 140 Q 0 100 -30 140 Q -80 170 -120 200 Z" transform="translate(0,120)" fill="#16823c"/>
+                <path class="tree-outline" d="M -160 60 Q 0 -140 160 60 L 120 60 Q 60 20 0 -20 Q -60 20 -120 60 Z" fill="none" stroke="#063a20" stroke-opacity="0.12" stroke-width="2"/>
+              </g>
+
+              <!-- trunk -->
+              <rect x="188" y="360" width="44" height="90" rx="6" fill="#6d3f29" stroke="#3d261b" stroke-opacity="0.3"/>
+
+              <!-- ornaments dynamic positions -->
+              <g class="ornaments" fill-opacity="0.98" stroke="#fff2" stroke-width="0.6">
+                <circle cx="105" cy="170" r="10" class="bauble red"/>
+                <circle cx="265" cy="170" r="10" class="bauble gold"/>
+                <circle cx="160" cy="220" r="8" class="bauble blue"/>
+                <circle cx="230" cy="250" r="9" class="light l1"/>
+                <circle cx="140" cy="260" r="8" class="light l2"/>
+                <circle cx="190" cy="110" r="8" class="bauble purple"/>
+                <circle cx="95" cy="235" r="7" class="light l3"/>
+                <circle cx="280" cy="220" r="7" class="light l4"/>
+                <!-- little garland -->
+                <path d="M60 200 Q120 180 180 200 T300 200" fill="none" stroke="#ffd2a8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity="0.7"/>
+              </g>
+
+              <!-- presents -->
+              <g class="presents">
+                <rect x="90" y="455" width="64" height="32" rx="6" fill="#ff6b6b" stroke="#9b2a2a"/>
+                <rect x="90" y="455" width="64" height="10" fill="#fff2" />
+                <rect x="240" y="455" width="78" height="34" rx="6" fill="#06b6d4" stroke="#0b7582"/>
+                <rect x="240" y="455" width="78" height="10" fill="#fff2" />
+              </g>
+            </svg>
+          </div>
+
+          <div class="message-area">
+            <h3 class="message-title">Gửi tới bạn và gia đình</h3>
+            <p class="message-text">
+              Chúc bạn một mùa Giáng Sinh an lành và tràn đầy yêu thương. 
+              Mong mỗi ngôi nhà đều rực sáng niềm vui, mỗi trái tim đều ấm áp hy vọng, 
+              và năm mới đem đến sức khỏe, bình an và những khởi đầu tươi đẹp.
+            </p>
+
+            <div class="signature">
+              <div class="from">
+                <span class="from-label">Thương mến,</span>
+                <strong class="from-name">Người bạn của bạn</strong>
+              </div>
+              <div class="meta">
+                <small class="date">2025 • Merry Christmas</small>
+              </div>
+            </div>
+
+            <div class="cta-row">
+              <button id="share-qr-default" class="btn primary">Hiển thị QR lời chúc</button>
+              <button id="share-qr-url" class="btn">Tạo QR từ liên kết</button>
+            </div>
+          </div>
+        </div>
+
+        <footer class="card-foot">
+          <small>Quét mã QR bên phải để mở lời chúc hoặc quà điện tử. Hoặc tạo và tải xuống QR để chia sẻ.</small>
+        </footer>
+      </section>
+
+      <!-- Scanner & QR generator -->
+      <aside class="card scanner" aria-labelledby="scannerTitle">
+        <h2 id="scannerTitle" class="card-title small">Mã QR & Trình quét</h2>
+
+        <!-- QR display & generator -->
+        <div class="qr-panel">
+          <div class="qr-preview" aria-hidden="false">
+            <img id="qr-image" alt="Mã QR lời chúc" />
+            <canvas id="qr-canvas" hidden></canvas>
+          </div>
+
+          <div class="qr-controls">
+            <label class="field">
+              <span>Nội dung QR (URL hoặc văn bản)</span>
+              <textarea id="qr-input" rows="3" placeholder="Nhập URL hoặc lời chúc. Ví dụ: https://example.com/loi-chuc hoặc 'Chúc mừng Giáng Sinh! ...'"></textarea>
+            </label>
+
+            <div class="row">
+              <button id="btn-generate" class="btn primary">Tạo mã QR</button>
+              <button id="btn-generate-text" class="btn">Tạo QR lời chúc có sẵn</button>
+            </div>
+
+            <div class="row small-gap">
+              <button id="btn-download-qr" class="btn" disabled>Tải ảnh QR</button>
+              <button id="btn-copy-content" class="btn muted" title="Sao chép nội dung được mã hóa">Sao chép nội dung</button>
+            </div>
+
+            <small class="muted">Bạn có thể quét trực tiếp từ màn hình hoặc tải ảnh QR để in/chia sẻ.</small>
+          </div>
+        </div>
+
+        <!-- QR scanner -->
+        <div class="scanner-area" aria-label="Trình quét mã QR">
+          <div id="qr-reader" class="qr-reader-placeholder" aria-hidden="false"></div>
+
+          <div class="scanner-controls">
+            <div class="btn-row">
+              <button id="start-scan" class="btn primary">Bắt đầu quét</button>
+              <button id="stop-scan" class="btn muted" disabled>Dừng</button>
+              <label class="file-upload btn">
+                <input type="file" id="qr-file" accept="image/*">
+                Tải ảnh QR lên
+              </label>
+            </div>
+
+            <div id="qr-result" class="qr-result" aria-live="polite">
+              <p class="hint">Kết quả quét sẽ hiện ở đây</p>
+              <div class="result-actions" hidden>
+                <div id="scanned-text" class="scanned-text"></div>
+                <div class="buttons">
+                  <button id="open-link" class="btn primary" hidden>Mở liên kết</button>
+                  <button id="copy-text" class="btn">Sao chép</button>
+                  <button id="clear-result" class="btn muted">Xóa</button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </aside>
+    </main>
+
+    <footer class="site-foot">
+      <small>Thiết kế & mã nguồn: Auto-generated — Bạn có thể chỉnh nội dung và color theme trong styles.css</small>
+    </footer>
+  </div>
+
+  <!-- Optional soft carol (user must click to enable) -->
+  <audio id="carol" loop preload="none">
+    <!-- no src by default to avoid autoplay; user can toggle if desired -->
+  </audio>
+
+  <script src="app.js"></script>
+</body>
+</html>
